@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# Environment variables (contains secrets)
+.env
+
+# Database file (too large for git)
+data/ecommerce.db
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Logs
+logs/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
