@@ -196,5 +196,5 @@ Companies in banking, healthcare, and government cannot send data to external AP
 
 ## Author
 
-**Your Name**  
+Bhanu Teja Challa  
 [LinkedIn](https://www.linkedin.com/in/challa-bhanu-teja/) | [GitHub](https://github.com/tejamp3)
